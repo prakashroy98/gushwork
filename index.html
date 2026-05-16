@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Web Page | Gushwork Assignment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="sticky-header" class="sticky-header">
+        <div class="container">
+            <div class="logo">GUSHWORK</div>
+            <button class="cta-btn">Get Started</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">GUSHWORK</div>
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Features</a></li>
+                    <li><a href="#">Pricing</a></li>
+                </ul>
+            </div>
+        </nav>
+        <div class="hero-content">
+            <h1>Premium Design Implementation</h1>
+            <p>Scroll down to see the sticky header and interactive carousel.</p>
+        </div>
+    </section>
+
+    <section class="carousel-section">
+        <div class="container">
+            <h2>Interactive Product Gallery</h2>
+            <div class="carousel-container">
+                <div class="main-image-container" id="zoom-container">
+                    <img src="assets/product2.jpg" id="main-image" alt="Product">
+                    <div id="zoom-lens"></div>
+                    <div id="zoom-result"></div>
+                </div>
+                
+                <div class="thumbnail-wrapper">
+                    <img class="thumb active" src="https://via.placeholder.com/800x500/333/fff?text=Product+Image" alt="Thumb 1">
+                    <img class="thumb" src="https://via.placeholder.com/800x500/444/fff?text=Design+View" alt="Thumb 2">
+                    <img class="thumb" src="https://via.placeholder.com/800x500/555/fff?text=Detail+View" alt="Thumb 3">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section style="height: 100vh; background: #f4f4f4;"></section>
+
+    <script src="script.js"></script>
+</body>
+</html>
